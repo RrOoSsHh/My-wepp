@@ -1,0 +1,25 @@
+# Pyrogram 2.0.106 هي آخر نسخة رسمية، والسورس مكتوب عليها
+pyrogram==2.0.106
+tgcrypto
+requests
+httpx[http2]
+aiohttp
+redis<6
+kvsqlite
+Python-ARQ
+pillow
+hijri_converter
+yt-dlp[default]
+shazamio
+pytio
+py-cpuinfo
+psutil
+SpeechRecognition
+pydub
+mutagen
+meval==2.5
+pytz
+gTTS
+akinator
+wget
+pytubefix
